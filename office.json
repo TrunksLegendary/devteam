@@ -1,0 +1,10 @@
+{
+  "monthly_costs_usd": {
+    "rent": 0,
+    "software_subscriptions": 0,
+    "internet_and_phone": 0,
+    "insurance": 0
+  },
+  "working_hours_per_month": 160,
+  "your_hourly_rate_usd": 0
+}
